@@ -1,0 +1,172 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the welcome.swinit-dev package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: welcome.swinit-dev\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 14:30+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../qml/About.qml:34
+msgid "About the App"
+msgstr ""
+
+#: ../qml/About.qml:54
+msgid "%1 App"
+msgstr ""
+
+#: ../qml/About.qml:70
+msgid "Version: "
+msgstr ""
+
+#: ../qml/About.qml:74
+msgid ""
+"UBports is an international community of developers and users who wish to "
+"keep Ubuntu Touch alive. The project was founded by Marius Gripsgard in 2015 "
+"as a place where developers can talk and learn from each other and help "
+"bring Ubuntu to more devices as a team. After Canonical announced the end of "
+"their support for Ubuntu Touch, the operating system was picked up by the "
+"community. The response has been fantastic and our community is growing "
+"rapidly."
+msgstr ""
+
+#: ../qml/About.qml:78
+msgid ""
+"It's our goal to keep Ubuntu Touch alive on all existing devices. While "
+"keeping all its good and beautiful parts, we want to reshape Ubuntu Touch to "
+"make it the operating system we want to use on a daily basis. Ubuntu is "
+"Linux for human beings, and Ubuntu Touch brings this spirit to mobile "
+"devices. We want to turn Ubuntu Touch into a true Linux distribution for "
+"mobile devices, while keeping its simple and elegant design."
+msgstr ""
+
+#: ../qml/About.qml:82
+msgid "SOURCE"
+msgstr ""
+
+#: ../qml/About.qml:82
+msgid "ISSUES"
+msgstr ""
+
+#: ../qml/About.qml:82
+msgid "DONATE"
+msgstr ""
+
+#. TRANSLATORS: A localized URL can be used for the license, but you must point out and link to the english one as authorative.
+#: ../qml/About.qml:102
+msgid ""
+"This program is free software: you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation, either version 3 of the License, or (at your option) "
+"any later version. This program is distributed in the hope that it will be "
+"useful, but WITHOUT ANY WARRANTY; without even the implied warranty of "
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the <a "
+"href='https://www.gnu.org/licenses/gpl-3.0.en.html'>GNU General Public "
+"License</a> for more details."
+msgstr ""
+
+#: ../qml/About.qml:106
+msgid "Copyright (c) 2018-2026 UBports <ubports.com>"
+msgstr ""
+
+#: ../qml/About.qml:110
+msgid "App maintained by"
+msgstr ""
+
+#: ../qml/Home.qml:31
+msgid "Welcome to %1"
+msgstr ""
+
+#: ../qml/Home.qml:74 ../qml/Main.qml:31
+msgid "Welcome to %1!"
+msgstr ""
+
+#: ../qml/Home.qml:79
+msgid "Change the future. Innovate and dream again."
+msgstr ""
+
+#: ../qml/Home.qml:84
+msgid ""
+"A private and innovative experience is made possible by you, as one of us. "
+"Regain control of choice and freedom — on your device and with your personal "
+"data."
+msgstr ""
+
+#: ../qml/Home.qml:103
+msgid "Be more than a consumer — help out."
+msgstr ""
+
+#. TRANSLATORS: Please ensure URLs are correct, otherwise the HTML fucks up.
+#: ../qml/Home.qml:109
+msgid ""
+"Actually change what you don't like. Be frustrated and fix limitations. <a "
+"href='https://github.com/ubports/ubports-touch'>Report bugs and send feature "
+"requests</a>. We are already this far along."
+msgstr ""
+
+#: ../qml/Home.qml:128
+msgid "Pay what's fair"
+msgstr ""
+
+#. TRANSLATORS: Please ensure the URLs are correct (and exist!), otherwise the HTML fucks up.
+#: ../qml/Home.qml:134
+msgid ""
+"Community volunteers ensured no up-front costs and openness. Something to "
+"consider with a <a href='https://liberapay.com/ubports'>Liberapay</a>, or "
+"(as a worse option) one-time <a href='https://paypal.me/ubports'>PayPal</a>, "
+"or monthly <a href='https://patreon.com/ubports'>Patreon</a> donation. This "
+"help is all the more appreciated. You feel great about your fair "
+"contribution and everyone is excited to participate. In return, you are not "
+"promised, but get more than fair service."
+msgstr ""
+
+#: ../qml/Home.qml:153
+msgid "Get in"
+msgstr ""
+
+#. TRANSLATORS: Please ensure URLs are correct (and exist!), otherwise the HTML fucks up.
+#: ../qml/Home.qml:159
+msgid ""
+"We are in this together. You get the latest development info, related news "
+"and much more. Join the Matrix room <b>#ubports.matrix.org</b>, the <a "
+"href='https://t.me/ubports'>Telegram Supergroup</a>, the <a href='https://"
+"forums.ubports.com/'>forums</a> and <a href='https://ubports.com/'>the e-"
+"mail newsletter you can tailor to your needs</a>."
+msgstr ""
+
+#. TRANSLATORS: Please ensure URLs are correct, otherwise the HTML fucks up.
+#: ../qml/Home.qml:164
+msgid ""
+"Made possible by <a href='https://ubports.com/sponsors'>our awesome "
+"sponsors, donors and patrons</a>. Thank you."
+msgstr ""
+
+#: ../qml/modules/DefaultHeader.qml:42
+msgid "About"
+msgstr ""
+
+#: ../qml/modules/DefaultHeader.qml:57
+msgid "Support Forum"
+msgstr ""
+
+#: ../qml/modules/DefaultHeader.qml:62
+msgid "Get involved"
+msgstr ""
+
+#: ../qml/modules/DefaultHeader.qml:67
+msgid "Newsletter"
+msgstr ""
+
+#: welcome.swinit-dev.desktop.in.h:1
+msgid "UBports"
+msgstr ""

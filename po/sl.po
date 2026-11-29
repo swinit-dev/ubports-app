@@ -1,0 +1,230 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the com.ubuntu.ubports package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: com.ubuntu.ubports\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-06-25 00:42+0000\n"
+"PO-Revision-Date: 2023-02-09 18:38+0000\n"
+"Last-Translator: HudobniVolk <hudobni.volk@tuta.io>\n"
+"Language-Team: Slovenian <https://hosted.weblate.org/projects/ubports/"
+"ubports-app/sl/>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
+"n%100==4 ? 2 : 3;\n"
+"X-Generator: Weblate 4.16-dev\n"
+
+#: ../qml/About.qml:34
+msgid "About the App"
+msgstr "O aplikaciji"
+
+#: ../qml/About.qml:54
+msgid "%1 App"
+msgstr "%1 Aplikacija"
+
+#: ../qml/About.qml:70
+msgid "Version: "
+msgstr "Različica: "
+
+#: ../qml/About.qml:74
+msgid ""
+"UBports is an international community of developers and users who wish to "
+"keep Ubuntu Touch alive. The project was founded by Marius Gripsgard in 2015 "
+"as a place where developers can talk and learn from each other and help "
+"bring Ubuntu to more devices as a team. After Canonical announced the end of "
+"their support for Ubuntu Touch, the operating system was picked up by the "
+"community. The response has been fantastic and our community is growing "
+"rapidly."
+msgstr ""
+"UBports je mednarodna skupnost razvijalcev in uporabnikov, ki želijo "
+"ohraniti Ubuntu Touch pri življenju. Projekt je leta 2015 ustanovil Marius "
+"Gripsgard kot prostor, kjer lahko razvijalci medsebojno komunicirajo, se "
+"učijo drug od drugega ter s skupnimi močmi pomagajo pripeljati Ubuntu okolje "
+"na čim več naprav. Ko je Canonical napovedal konec podpore za Ubuntu Touch, "
+"je operacijski sistem prevzela skupnost. Odziv je bil fantastičen in naša "
+"skupnost hitro raste."
+
+#: ../qml/About.qml:78
+msgid ""
+"It's our goal to keep Ubuntu Touch alive on all existing devices. While "
+"keeping all its good and beautiful parts, we want to reshape Ubuntu Touch to "
+"make it the operating system we want to use on a daily basis. Ubuntu is "
+"Linux for human beings, and Ubuntu Touch brings this spirit to mobile "
+"devices. We want to turn Ubuntu Touch into a true Linux distribution for "
+"mobile devices, while keeping its simple and elegant design."
+msgstr ""
+"Naš cilj je ohraniti Ubuntu Touch pri življenju v vseh obstoječih napravah. "
+"Vse dobre in uporabne dele Ubuntu Touch želimo ohraniti, hkrati pa ga želimo "
+"preoblikovati tako, da bo postal operacijski sistem, ki ga želimo "
+"uporabljati za vsakodnevno rabo. Ubuntu je Linux operacijski sistem za ljudi "
+"in Ubuntu Touch prinaša ta duh v mobilne naprave. Ubuntu Touch želimo "
+"spremeniti v pravo Linux distribucijo namenjeno za mobilne naprave, hkrati "
+"pa želimo ohraniti tudi njegovo preprosto in elegantno zasnovo."
+
+#: ../qml/About.qml:82
+msgid "SOURCE"
+msgstr "IZVOR"
+
+#: ../qml/About.qml:82
+msgid "ISSUES"
+msgstr "TEŽAVE"
+
+#: ../qml/About.qml:82
+msgid "DONATE"
+msgstr "DONIRAJ"
+
+#. TRANSLATORS: A localized URL can be used for the license, but you must point out and link to the english one as authorative.
+#: ../qml/About.qml:102
+msgid ""
+"This program is free software: you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation, either version 3 of the License, or (at your option) "
+"any later version. This program is distributed in the hope that it will be "
+"useful, but WITHOUT ANY WARRANTY; without even the implied warranty of "
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the <a "
+"href='https://www.gnu.org/licenses/gpl-3.0.en.html'>GNU General Public "
+"License</a> for more details."
+msgstr ""
+"Ta program je prosta programska oprema: lahko ga distribuirate naprej in/ali "
+"spreminjate pod pogoji splošne javne licence GNU, kot jo je objavila "
+"fundacija Free Software Foundation, bodisi različica 3 te licence ali bodisi "
+"(po vaši izbiri) katere koli poznejše različice. Ta program se distribuira v "
+"upanju, da bo uporaben, vendar pa je BREZ KATEREGAKOLI JAMSTVA; celo brez "
+"implicitnega jamstva o PRIMERNOSTI ZA PRODAJO ali PRIMERNOSTI ZA DOLOČEN "
+"NAMEN. Za več podrobnosti glej <a href='https://www.gnu.org/licenses/gpl-"
+"3.0.en.html'>Splošna javna licenca GNU</a>."
+
+#: ../qml/About.qml:106
+msgid "Copyright (c) 2018 UBports <ubports.com>"
+msgstr "Avtorske pravice (c) 2018 UBports <ubports.com>"
+
+#: ../qml/About.qml:110
+msgid "Maintained by"
+msgstr "Vzdržuje ga"
+
+#: ../qml/Home.qml:31 ../qml/Home.qml:72 ../qml/Main.qml:32
+msgid "Welcome to %1!"
+msgstr "Dobrodošli v %1!"
+
+#: ../qml/Home.qml:77
+msgid "We can change the future! Let's innovate and dream again."
+msgstr "Lahko spremenimo prihodnjost! Bodimo ustvarjalni in spet sanjajmo."
+
+#: ../qml/Home.qml:82
+msgid ""
+"UBports builds the most private and innovative experience. It is limited in "
+"potential only by what you - the community member - can dream. Regain "
+"control of your device and personal data. You have choice and freedom with "
+"UBports."
+msgstr ""
+"UBports ustvarja izkušnjo popolne zasebnosti in ustvarjalnosti. Njen "
+"potencial je omejen le na to, kaj lahko vi - član skupnosti - sanjarite. "
+"Vrnite si nadzor nad svojo napravo in svojimi osebnimi podatki. Z UBports "
+"imate izbiro in svobodo spet v svojih rokah."
+
+#: ../qml/Home.qml:101
+msgid "Be more than a spectator - Become a game changer!"
+msgstr ""
+"Bodite več kot le gledalec - postanite igralec, ki bo spremenil potek igre!"
+
+#. TRANSLATORS: Please make sure the URLs are correct and don't fuck up the HTML.
+#: ../qml/Home.qml:107
+msgid ""
+"With UBports you can actually change the things you don't like. Ever felt "
+"frustrated by a feature or a limitation or a weird layout? Get it changed! "
+"By <a href='https://github.com/ubports/ubports-touch'>reporting bugs and "
+"sending feature requests</a> UBports will become the smartest platform "
+"you've ever experienced."
+msgstr ""
+"Z UBports lahko dejansko spremenite stvari, ki vam niso všeč. Ste se kdaj "
+"počutili razočarani zaradi funkcije, omejitve ali čudne postavitve "
+"elementov? Dajte to spremeniti! S <a href='https://github.com/ubports/"
+"ubports-touch'>poročanjem o napakah in pošiljanjem zahtevkov o izboljšavah</"
+"a> bo UBports postala najpametnejša platforma, ki ste jo kadarkoli do sedaj "
+"izkusili."
+
+#: ../qml/Home.qml:126
+msgid "Pay what's fair"
+msgstr "Plačaj, kot se ti zdi pošteno"
+
+#. TRANSLATORS: Please make sure the URLs are correct (and exist!) and don't fuck up the HTML.
+#: ../qml/Home.qml:132
+msgid ""
+"UBports was created and exists because of many volunteers in the community "
+"near you and all over the world. Although we don't ask for a fixed fee we do "
+"depend on financial support from the community. So if you like Ubuntu Touch "
+"and want to see the project succeed, please consider a <a href='https://"
+"paypal.me/ubports'>one-time</a> or <a href='https://patreon.com/"
+"ubports'>regular monthly</a> or <a href='https://liberapay.com/"
+"ubports'>weekly</a> donation. We sincerely appreciate it and we know that "
+"you'll feel great about your fair contribution and be excited to particpate. "
+"In return, we believe in providing fair sevice and opportunity with "
+"transparency to all members of the project."
+msgstr ""
+"UBports je nastal in obstaja zaradi številnih prostovoljcev v skupnosti v "
+"vaši bližini in po vsem svetu. Za svoje delo ne zahtevamo fiksnega "
+"honorarja, smo pa v veliki meri odvisni od finančne podpore naše skupnosti. "
+"Če vam je torej všeč Ubuntu Touch in če želite videti, da projekt uspe, vas "
+"prosimo, da razmislite o <a href='https://paypal.me/ubports'>enkratni</a> "
+"ali <a href='https://patreon.com/ubports'>redni mesečni</a> ali <a "
+"href='https://liberapay.com/ubports'>tedenski</a> donaciji. Iskreno vam bomo "
+"hvaležni za vsak vaš prispevek in vemo, da se boste ob podpori projektu in s "
+"tem tudi sodelovanjem dobro počuti. V zameno verjamemo v zagotavljanje "
+"poštenih storitev in priložnosti s transparentnostjo vsem članom projekta."
+
+#: ../qml/Home.qml:151
+msgid "Get looped in"
+msgstr "Postani član"
+
+#. TRANSLATORS: Please make sure the URLs are correct (and exist!) and don't fuck up the HTML.
+#: ../qml/Home.qml:157
+msgid ""
+"We are in this together. As a starting point, stay on top of the latest "
+"developments, related news and a whole bunch of other experience-enhancing "
+"updates. Join our matrix room <b>#ubports.matrix.org</b>, <a href='https://t."
+"me/ubports'>Telegram Supergroup</a>, <a href='https://forums.ubports."
+"com/'>Forums</a> or <a href='https://ubports.com/'>e-mail newsletter "
+"subscription form on this page</a> to stay in the loop."
+msgstr ""
+"Vsi smo skupaj v tem. Bodite na tekočem z najnovejšimi dogodki, povezanimi "
+"novicami in kopico drugih posodobitev in nadgradenj za izboljšanje svoje "
+"izkušnje. Pridružite se nam na naslednjih socialnih omrežjih <b>#ubports."
+"matrix.org</b>, <a href='https://t.me/ubports'>Telegram Supergroup</a>, <a "
+"href='https://forums.ubports.com/'>forumi</a> ali izpolnite <a "
+"href='https://ubports.com/'>obrazec za naročanje na e-novice na tej strani</"
+"a>, da ostanete na tekočem."
+
+#. TRANSLATORS: Please make sure the URLs are correct and don't fuck up the HTML.
+#: ../qml/Home.qml:162
+msgid ""
+"UBports is made possible by our <a href='https://ubports.com/sponsors'>our "
+"awesome sponsors, donors and patrons</a>!"
+msgstr ""
+"Delovanje projekta UBports omogočajo <a href='https://ubports.com/"
+"sponsors'>naši izjemni sponzorji, donatorji in pokrovitelji</a>!"
+
+#: ../qml/modules/DefaultHeader.qml:36
+msgid "About"
+msgstr "O aplikaciji"
+
+#: ../qml/modules/DefaultHeader.qml:48
+msgid "Support Forum"
+msgstr "Forum za podporo"
+
+#: ../qml/modules/DefaultHeader.qml:52
+msgid "Get involved"
+msgstr "Pridružite se nam"
+
+#: ../qml/modules/DefaultHeader.qml:56
+msgid "Newsletter"
+msgstr "Glasilo"
+
+#: com.ubuntu.ubports.desktop.in.h:1
+msgid "UBports"
+msgstr "UBports"

@@ -1,0 +1,237 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: com.ubuntu.ubports\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-06-25 00:42+0000\n"
+"PO-Revision-Date: 2023-01-23 16:52+0000\n"
+"Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
+"Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/ubports/"
+"ubports-app/nb_NO/>\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.16-dev\n"
+
+#: ../qml/About.qml:34
+msgid "About the App"
+msgstr "Om dette programmet"
+
+#: ../qml/About.qml:54
+msgid "%1 App"
+msgstr "%1 program"
+
+#: ../qml/About.qml:70
+msgid "Version: "
+msgstr "Versjon: "
+
+#: ../qml/About.qml:74
+msgid ""
+"UBports is an international community of developers and users who wish to "
+"keep Ubuntu Touch alive. The project was founded by Marius Gripsgard in 2015 "
+"as a place where developers can talk and learn from each other and help "
+"bring Ubuntu to more devices as a team. After Canonical announced the end of "
+"their support for Ubuntu Touch, the operating system was picked up by the "
+"community. The response has been fantastic and our community is growing "
+"rapidly."
+msgstr ""
+"UBports er et internasjonalt gemenskap av utviklere og brukere som ønsker å "
+"holde Ubuntu Touch i live. Prosjektet ble grunnlagt av Marius Gripsgard i "
+"2015 som et sted der utviklere kan snakke og lære fra hverandre og bringe "
+"Ubuntu til flere enheter som et lag. Etter at Canonical kunngjorde at de "
+"trakk støtten av Ubuntu Touch, ble operativsystemet plukket opp av "
+"fellesskapet. Tilbakemeldingen har vært fantastisk, og det vokser raskt."
+
+#: ../qml/About.qml:78
+msgid ""
+"It's our goal to keep Ubuntu Touch alive on all existing devices. While "
+"keeping all its good and beautiful parts, we want to reshape Ubuntu Touch to "
+"make it the operating system we want to use on a daily basis. Ubuntu is "
+"Linux for human beings, and Ubuntu Touch brings this spirit to mobile "
+"devices. We want to turn Ubuntu Touch into a true Linux distribution for "
+"mobile devices, while keeping its simple and elegant design."
+msgstr ""
+"Det er vårt mål å holde Ubuntu Touch i live på alle eksisterende enheter. "
+"Mens det å holde ved like er gode og fine deler, ønsker vi å omforme Ubuntu "
+"Touch for å gjøre det til det operativsystemet vi ønsker i det daglige. "
+"Ubuntu er Linux for mennesker, og Ubtuntu Touch bringer denne ånden til "
+"mobile enheter. Vi ønsker å gjøre Ubuntu Touch til en sann Linux-"
+"distribusjon for mobile enheter, samtidig som vi beholder dets enkle og "
+"elegante design."
+
+#: ../qml/About.qml:82
+#, fuzzy
+msgid "SOURCE"
+msgstr "Kilde"
+
+#: ../qml/About.qml:82
+#, fuzzy
+msgid "ISSUES"
+msgstr "Problemer"
+
+#: ../qml/About.qml:82
+#, fuzzy
+msgid "DONATE"
+msgstr "Doner"
+
+#. TRANSLATORS: A localized URL can be used for the license, but you must point out and link to the english one as authorative.
+#: ../qml/About.qml:102
+msgid ""
+"This program is free software: you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation, either version 3 of the License, or (at your option) "
+"any later version. This program is distributed in the hope that it will be "
+"useful, but WITHOUT ANY WARRANTY; without even the implied warranty of "
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the <a "
+"href='https://www.gnu.org/licenses/gpl-3.0.en.html'>GNU General Public "
+"License</a> for more details."
+msgstr ""
+"Dette programmet er fri programvare: Du kan redistribuere det og/eller endre "
+"det i henhold til vilkårene i GNU General Public-lisensen, som publisert av "
+"Free Software Foundation, enten versjon 3 av lisensen, eller (på eget "
+"initiativ,) enhver senere versjon. Dette programmet kommer deg i hende i håp "
+"om at det er nyttig, men UTEN NOEN FORM FOR GARANTI; selv uten implisitt "
+"garanti om SALGBARHET eller EGNETHET FOR ET GITT FORMÅL. Sjekk <a "
+"href='https://www.gnu.org/licenses/gpl-3.0.en.html'>GNU General Public-"
+"lisensen</a> for flere detaljer."
+
+#: ../qml/About.qml:106
+msgid "Copyright (c) 2018 UBports <ubports.com>"
+msgstr "Copyright (c) 2018 UBports <ubports.com>"
+
+#: ../qml/About.qml:110
+msgid "Maintained by"
+msgstr "Vedlikeholdes av"
+
+#: ../qml/Home.qml:31 ../qml/Home.qml:72 ../qml/Main.qml:32
+msgid "Welcome to %1!"
+msgstr "Velkommen til %1!"
+
+#: ../qml/Home.qml:77
+msgid "We can change the future! Let's innovate and dream again."
+msgstr "Vi kan forandre fremtiden! La oss innovere og drømme igjen."
+
+#: ../qml/Home.qml:82
+msgid ""
+"UBports builds the most private and innovative experience. It is limited in "
+"potential only by what you - the community member - can dream. Regain "
+"control of your device and personal data. You have choice and freedom with "
+"UBports."
+msgstr ""
+"UBports bygger den mest private og innovative opplevelsen. Det er begrenset "
+"i potensial bare av det du - samfunnsmedlemmet - kan drømme. Få kontroll "
+"over enheten din og dine personlige data. Du har valg og frihet med Uports."
+
+#: ../qml/Home.qml:101
+msgid "Be more than a spectator - Become a game changer!"
+msgstr "Vær mer enn en tilskuer - Delta i utviklingen!"
+
+#. TRANSLATORS: Please make sure the URLs are correct and don't fuck up the HTML.
+#: ../qml/Home.qml:107
+msgid ""
+"With UBports you can actually change the things you don't like. Ever felt "
+"frustrated by a feature or a limitation or a weird layout? Get it changed! "
+"By <a href='https://github.com/ubports/ubports-touch'>reporting bugs and "
+"sending feature requests</a> UBports will become the smartest platform "
+"you've ever experienced."
+msgstr ""
+"Med UBports kan du faktisk endre det du ikke liker. Har du noen gang latt "
+"deg irritere over en funksjon, begrensning eller rart oppsett? Endre det! "
+"Ved å <a href='https://github.com/ubports/ubports-touch'>innrapportere feil "
+"og sende funksjonsforespørsler</a> vil UBports bli den smarteste plattformen "
+"du noensinne har opplevd."
+
+#: ../qml/Home.qml:126
+msgid "Pay what's fair"
+msgstr "Betal det som er rimelig"
+
+#. TRANSLATORS: Please make sure the URLs are correct (and exist!) and don't fuck up the HTML.
+#: ../qml/Home.qml:132
+msgid ""
+"UBports was created and exists because of many volunteers in the community "
+"near you and all over the world. Although we don't ask for a fixed fee we do "
+"depend on financial support from the community. So if you like Ubuntu Touch "
+"and want to see the project succeed, please consider a <a href='https://"
+"paypal.me/ubports'>one-time</a> or <a href='https://patreon.com/"
+"ubports'>regular monthly</a> or <a href='https://liberapay.com/"
+"ubports'>weekly</a> donation. We sincerely appreciate it and we know that "
+"you'll feel great about your fair contribution and be excited to particpate. "
+"In return, we believe in providing fair sevice and opportunity with "
+"transparency to all members of the project."
+msgstr ""
+"UBports ble opprettet og eksisterer i kraft av de mange frivillige i "
+"fellesskapet, nær deg og verden over. Selv om vi ikke spør om en fast pris, "
+"avhenger vi av finansiell støtte fra fellesskapet. Så hvis du liker Ubuntu "
+"Touch og ønsker å se at det lykkes, overvei å sende en <a href='https://"
+"paypal.me/ubports'>engangs-</a>, <a href='https://patreon.com/"
+"ubports'>månedlig</a> eller <a href='https://liberapay.com/"
+"ubports'>ukentlig</a> donasjon. Vi setter virkelig pris på det, og vet at du "
+"vil føle deg vel som følge av din rettferdige bidragsytelse, og bli ivrig "
+"etter å delta. I gjengjeld, tror vi på det å tilby rettferdige tjenester, og "
+"muligheter med fritt innsyn til alle medlemmene i prosjektet."
+
+#: ../qml/Home.qml:151
+msgid "Get looped in"
+msgstr "Delta i utviklingen"
+
+#. TRANSLATORS: Please make sure the URLs are correct (and exist!) and don't fuck up the HTML.
+#: ../qml/Home.qml:157
+msgid ""
+"We are in this together. As a starting point, stay on top of the latest "
+"developments, related news and a whole bunch of other experience-enhancing "
+"updates. Join our matrix room <b>#ubports.matrix.org</b>, <a href='https://t."
+"me/ubports'>Telegram Supergroup</a>, <a href='https://forums.ubports."
+"com/'>Forums</a> or <a href='https://ubports.com/'>e-mail newsletter "
+"subscription form on this page</a> to stay in the loop."
+msgstr ""
+"Vi er i dette sammen. Som utgangspunkt, hold deg oppdatert med den seneste "
+"utviklingen, relaterte nyheter og en hel del andre opplevelsesforbedrende "
+"oppdateringer. Ta del i Matrix.rommet <b>#ubports.matrix.org</b>, <a "
+"href='https://t.me/ubports'>Telegram-supergruppen</a>, <a "
+"href='https://forums.ubports.com/'>Forumet</a> eller <a href='https://ubports"
+".com/'>e-postnyhetsbrevet du kan tilpasse på denne siden</a> for å holde deg "
+"oppdatert med det som skjer."
+
+#. TRANSLATORS: Please make sure the URLs are correct and don't fuck up the HTML.
+#: ../qml/Home.qml:162
+msgid ""
+"UBports is made possible by our <a href='https://ubports.com/sponsors'>our "
+"awesome sponsors, donors and patrons</a>!"
+msgstr ""
+"UBports er mulig med støtte fra fantastiske <a href='https://ubports.com/"
+"sponsors'>sponsorer, donorer og mesenater</a>!"
+
+#: ../qml/modules/DefaultHeader.qml:36
+msgid "About"
+msgstr "Om"
+
+#: ../qml/modules/DefaultHeader.qml:48
+msgid "Support Forum"
+msgstr "Brukerstøtteforum"
+
+#: ../qml/modules/DefaultHeader.qml:52
+msgid "Get involved"
+msgstr "Involver deg"
+
+#: ../qml/modules/DefaultHeader.qml:56
+msgid "Newsletter"
+msgstr "Nyhetsbrev"
+
+#: com.ubuntu.ubports.desktop.in.h:1
+msgid "UBports"
+msgstr "UBports"
+
+#~ msgid "Welcome to UBports!"
+#~ msgstr "Velkommen til UBports!"
+
+#~ msgid "UBports App"
+#~ msgstr "UBports App"
+
+#~ msgid "Maintained by Jan Sprinz <jan@ubports.com>"
+#~ msgstr "Vedlikeholdt av Jan Sprinz <jan@ubports.com>"

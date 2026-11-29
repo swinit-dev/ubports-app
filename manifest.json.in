@@ -1,0 +1,15 @@
+{
+    "name": "welcome.swinit-dev",
+    "description": "Welcome to UBports",
+    "title": "UBports",
+    "hooks": {
+        "ubports": {
+            "apparmor": "welcome.swinit-dev.apparmor",
+            "desktop":  "welcome.swinit-dev.desktop"
+        }
+    },
+    "version": "1.9.2",
+    "maintainer": "UBports <dev@ubports.com>",
+    "architecture": "$ENV{CLICK_ARCH}",
+    "framework" : "ubuntu-sdk-20.04"
+}

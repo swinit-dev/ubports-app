@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: com.ubuntu.ubports\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-06-25 00:42+0000\n"
+"PO-Revision-Date: 2023-01-21 11:24+0000\n"
+"Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
+"Language-Team: Arabic <https://hosted.weblate.org/projects/ubports/"
+"ubports-app/ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 4.15.1\n"
+
+#: ../qml/About.qml:34
+msgid "About the App"
+msgstr "حول التطبيق"
+
+#: ../qml/About.qml:54
+msgid "%1 App"
+msgstr "تطبيق 1%"
+
+#: ../qml/About.qml:70
+msgid "Version: "
+msgstr "اصدارة :_ "
+
+#: ../qml/About.qml:74
+msgid ""
+"UBports is an international community of developers and users who wish to "
+"keep Ubuntu Touch alive. The project was founded by Marius Gripsgard in 2015 "
+"as a place where developers can talk and learn from each other and help "
+"bring Ubuntu to more devices as a team. After Canonical announced the end of "
+"their support for Ubuntu Touch, the operating system was picked up by the "
+"community. The response has been fantastic and our community is growing "
+"rapidly."
+msgstr ""
+"UBports هو مجتمع دولي من المطورين والمستخدمين الذين يرغبون في الحفاظ على "
+"أوبونتو تاتش على قيد الحياة. تم تأسيس المشروع من قبل Marius Gripsgard في عام "
+"2015 كمكان حيث يمكن للمطورين التحدث والتعلم من بعضهم البعض وتساعد في جلب "
+"أوبونتو إلى مزيد من الأجهزة كفريق واحد. بعد أن أعلنت كانوناليكال نهاية دعمها "
+"لأوبونتو تاتش، تم اختيار نظام التشغيل من قبل المجتمع. كان الصدى رائعا "
+"ومجتمعنا ينمو بسرعة."
+
+#: ../qml/About.qml:78
+msgid ""
+"It's our goal to keep Ubuntu Touch alive on all existing devices. While "
+"keeping all its good and beautiful parts, we want to reshape Ubuntu Touch to "
+"make it the operating system we want to use on a daily basis. Ubuntu is "
+"Linux for human beings, and Ubuntu Touch brings this spirit to mobile "
+"devices. We want to turn Ubuntu Touch into a true Linux distribution for "
+"mobile devices, while keeping its simple and elegant design."
+msgstr ""
+"ان هدفنا الحفاظ على أوبونتو تاتش على قيد الحياة على جميع الأجهزة الموجودة. "
+"مع الحفاظ على جميع أجزائه جيدة وجميلة، ونحن نريد إعادة تشكيل أوبونتو تاتش "
+"لجعله نظام تشغيل نريده أن يستخدم على أساس يومي. أوبونتو هو لينكس للبشر، و "
+"أوبونتو تاتش يجلب هذه الروح إلى الأجهزة النقالة. نريد تحويل أوبونتو تاتش الي "
+"توزيعة لينكس للأجهزة النقالة، مع الحفاظ على تصميمه البسيط والأنيق."
+
+#: ../qml/About.qml:82
+msgid "SOURCE"
+msgstr "الكود المصدري"
+
+#: ../qml/About.qml:82
+msgid "ISSUES"
+msgstr "المشاكل"
+
+#: ../qml/About.qml:82
+msgid "DONATE"
+msgstr "التبرع"
+
+#. TRANSLATORS: A localized URL can be used for the license, but you must point out and link to the english one as authorative.
+#: ../qml/About.qml:102
+#, fuzzy
+msgid ""
+"This program is free software: you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation, either version 3 of the License, or (at your option) "
+"any later version. This program is distributed in the hope that it will be "
+"useful, but WITHOUT ANY WARRANTY; without even the implied warranty of "
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the <a "
+"href='https://www.gnu.org/licenses/gpl-3.0.en.html'>GNU General Public "
+"License</a> for more details."
+msgstr ""
+"هذا البرنامج هو برنامج مجاني: يمكنك إعادة توزيعه و / أو تعديله تحت شروط رخصة "
+"GNU العمومية والتي نشرتها مؤسسة البرمجيات الحرة، سواء الإصدار 3 من الرخصة، "
+"أو (باختيارك) أي إصدار لاحق. يتم توزيع هذا البرنامج على أمل أن يكون مفيدا، "
+"ولكن من دون أي ضمان. حتى من دون ضمان ضمني للتسويق أو الملاءمة لغرض معين. "
+"انظر <a href='https://www.gnu.org/licenses/gpl-3.0.ar.html'>رخصة GNU "
+"العمومية العامة</a> لتفاصيل اكثر."
+
+#: ../qml/About.qml:106
+msgid "Copyright (c) 2018 UBports <ubports.com>"
+msgstr "حقوق التأليف والنشر (c) 2018 UBports <ubports.com>"
+
+#: ../qml/About.qml:110
+msgid "Maintained by"
+msgstr "محفوظ من قبل"
+
+#: ../qml/Home.qml:31 ../qml/Home.qml:72 ../qml/Main.qml:32
+msgid "Welcome to %1!"
+msgstr "مرحبا بك في %1!"
+
+#: ../qml/Home.qml:77
+msgid "We can change the future! Let's innovate and dream again."
+msgstr "يمكننا تغيير المستقبل! دعنا نبتكر ونحلم مرة اخرى."
+
+#: ../qml/Home.qml:82
+msgid ""
+"UBports builds the most private and innovative experience. It is limited in "
+"potential only by what you - the community member - can dream. Regain "
+"control of your device and personal data. You have choice and freedom with "
+"UBports."
+msgstr ""
+"UBports يقوم ببناء التجربة الأكثر خصوصية وابتكارا. قد يكون محدود بك في "
+"الامكانيات -عضو المجتمع - يمكن ان يحلم. اعادة التحكم في جهازك والبيانات "
+"الشخصية. لديك الخيار والحرية مع UBports."
+
+#: ../qml/Home.qml:101
+msgid "Be more than a spectator - Become a game changer!"
+msgstr "كن اكثر من متفرج - اصبح مغيير اللعبة!"
+
+#. TRANSLATORS: Please make sure the URLs are correct and don't fuck up the HTML.
+#: ../qml/Home.qml:107
+msgid ""
+"With UBports you can actually change the things you don't like. Ever felt "
+"frustrated by a feature or a limitation or a weird layout? Get it changed! "
+"By <a href='https://github.com/ubports/ubports-touch'>reporting bugs and "
+"sending feature requests</a> UBports will become the smartest platform "
+"you've ever experienced."
+msgstr ""
+"مع ubports يمكنك فعلا تغيير الأشياء التي لا تعجبك. شعرت بالإحباط من قبل ميزة "
+"أو تقييد أو تخطيط غريب؟ الحصول على تغيير! بواسطة <a href='https://github.com/"
+"ubports/ubports-touch'>الإبلاغ عن الأخطاء وإرسال طلبات ميزة</a> UBports سوف "
+"يصبح أذكى منصة قمت بتجربتها في أي وقت مضى."
+
+#: ../qml/Home.qml:126
+msgid "Pay what's fair"
+msgstr "إدفع لما هو عادل"
+
+#. TRANSLATORS: Please make sure the URLs are correct (and exist!) and don't fuck up the HTML.
+#: ../qml/Home.qml:132
+msgid ""
+"UBports was created and exists because of many volunteers in the community "
+"near you and all over the world. Although we don't ask for a fixed fee we do "
+"depend on financial support from the community. So if you like Ubuntu Touch "
+"and want to see the project succeed, please consider a <a href='https://"
+"paypal.me/ubports'>one-time</a> or <a href='https://patreon.com/"
+"ubports'>regular monthly</a> or <a href='https://liberapay.com/"
+"ubports'>weekly</a> donation. We sincerely appreciate it and we know that "
+"you'll feel great about your fair contribution and be excited to particpate. "
+"In return, we believe in providing fair sevice and opportunity with "
+"transparency to all members of the project."
+msgstr ""
+"UBports تم إنشاؤه ويوجد بسبب العديد من المتطوعين في المجتمع بالقرب منك وجميع "
+"أنحاء العالم. على الرغم من أننا لا نطلب رسوم ثابتة نحن نعتمد على الدعم "
+"المالي من المجتمع. لذلك إذا كنت تحب أوبونتو توتش وتريد أن ترى نجاح المشروع، "
+"يرجى الاطلاع على <a href='https://paypal.me/ubports'>مرة واحدة</a> أو <a "
+"href='https://patreon.com/ubports'>التبرع الشهري المنتظم</a> أو <a "
+"href='https://liberapay.com/ubports'> للتبرع </a> الأسبوعي. ونحن نقدر ذلك "
+"بصدق ، ونحن نعلم انك سوف تشعر بالسعادة بشأن مساهمتك العادلة وتكون متحمسا "
+"للمشاركة. وفي المقابل ، نؤمن بتوفير الخدمة العادلة والفرص التي تتيح الشفافية "
+"لجميع أعضاء المشروع."
+
+#: ../qml/Home.qml:151
+msgid "Get looped in"
+msgstr "كن على اطلاع"
+
+#. TRANSLATORS: Please make sure the URLs are correct (and exist!) and don't fuck up the HTML.
+#: ../qml/Home.qml:157
+#, fuzzy
+#| msgid ""
+#| "We are in this together. As a starting point, stay on top of the latest "
+#| "developments, related news and a whole bunch of other experience-"
+#| "enhancing updates. <a href='https://list.ubports.com/mailman/"
+#| "listinfo'>Join our e-mail newsletter</a> to stay in the loop."
+msgid ""
+"We are in this together. As a starting point, stay on top of the latest "
+"developments, related news and a whole bunch of other experience-enhancing "
+"updates. Join our matrix room <b>#ubports.matrix.org</b>, <a href='https://t."
+"me/ubports'>Telegram Supergroup</a>, <a href='https://forums.ubports."
+"com/'>Forums</a> or <a href='https://ubports.com/'>e-mail newsletter "
+"subscription form on this page</a> to stay in the loop."
+msgstr ""
+"نحن معا في هذا. كنقطة انطلاق، كن على رأس أحدث التطورات والأخبار ذات الصلة، "
+"ومجموعة كاملة من تحسينات التجربة الأخرى والتحديثات. <a href='https://ubports."
+"com/r/appsubscribe'>انضم لقائمتنا البريدية</a> للاطلاع والبقاء على اطلاع."
+
+#. TRANSLATORS: Please make sure the URLs are correct and don't fuck up the HTML.
+#: ../qml/Home.qml:162
+msgid ""
+"UBports is made possible by our <a href='https://ubports.com/sponsors'>our "
+"awesome sponsors, donors and patrons</a>!"
+msgstr ""
+"UBports صار ممكنا بمساعدة<a href='https://ubports.com/sponsors'>داعمينا "
+"الرائعين، المتبرعين و الباترونز</a>!"
+
+#: ../qml/modules/DefaultHeader.qml:36
+msgid "About"
+msgstr "حول"
+
+#: ../qml/modules/DefaultHeader.qml:48
+msgid "Support Forum"
+msgstr "منتدى الدعم"
+
+#: ../qml/modules/DefaultHeader.qml:52
+msgid "Get involved"
+msgstr "قم بدعوة"
+
+#: ../qml/modules/DefaultHeader.qml:56
+msgid "Newsletter"
+msgstr "النشرة الإخبارية"
+
+#: com.ubuntu.ubports.desktop.in.h:1
+msgid "UBports"
+msgstr "UBports"
+
+#~ msgid "Welcome to UBports!"
+#~ msgstr "مرحبا بك في UBports!"
+
+#~ msgid "UBports App"
+#~ msgstr "تطبيق UBports"
+
+#~ msgid "Meet The Team"
+#~ msgstr "التقي بالفريق"
+
+#~ msgid "Devices"
+#~ msgstr "الاجهزة"
+
+#~ msgid "Home"
+#~ msgstr "الرئيسية"
+
+#~ msgid "Maintained by Jan Sprinz <jan@ubports.com>"
+#~ msgstr "تم إصلاحها بواسطة Jan Sprinz <jan@ubports.com>"
+
+#~ msgid ""
+#~ "<a href='https://github.com/ubports/ubports-app'>SOURCE</a> | <a "
+#~ "href='https://github.com/ubports/ubports-app/issues'>ISSUES</a> | <a "
+#~ "href='https://patreon.com/ubports'>DONATE</a>"
+#~ msgstr ""
+#~ "<a href='https://github.com/ubports/ubports-app'>الكود المصدري</a> | <a "
+#~ "href='https://github.com/ubports/ubports-app/issues'>المشاكل</a> | <a "
+#~ "href='https://patreon.com/ubports'>التبرع</a>"
